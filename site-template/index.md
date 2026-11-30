@@ -21,7 +21,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 2 | Functions & Arrays | Array manipulation functions in C++ | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab02-functions-arrays) |
 | 3 | Complexity Analysis | Empirical time complexity analysis (O(n), O(n²), O(log n)) | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | Custom dynamic array list operations | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | Singly linked list with deep copy | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab05-linked-list) |
+| 5 | Linked List | Singly linked list with deep copy |  |
 | 6 | Array-Based Linked List & Recursion | Array-backed linked list & recursion | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
 | 7 | Stacks & Queues | Stacks, queues, and balanced bracket checker | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab07-stacks-queues) |
 | 8 | Searching & Hashing | Search algorithms and hash tables | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab08-searching-hashing) |
