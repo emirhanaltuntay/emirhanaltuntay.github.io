@@ -17,7 +17,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | Initialized Git repo & basic Git workflow | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab01-git-introduction) |
+| 1 | Git Introduction | Initialized Git repo & basic Git workflow |  |
 | 2 | Functions & Arrays | Array manipulation functions in C++ | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab02-functions-arrays) |
 | 3 | Complexity Analysis | Empirical time complexity analysis (O(n), O(n²), O(log n)) | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | Custom dynamic array list operations | [view](https://github.com/emirhanaltuntay/emirhanaltuntay.github.io/tree/main/labs/lab04-array-list) |
